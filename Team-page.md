@@ -4,7 +4,7 @@
 @eliezerRevach
 
 # Evyatar Golan
-@EvjaG
+https://github.com/EvjaG
 
 # Gabi Gutkin
 @gabigut27
