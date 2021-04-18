@@ -1,12 +1,21 @@
 ### Developers
 ***
-# [https://github.com/eliezerRevach](Eliezer Revach)
+# [Eliezer Revach](https://github.com/eliezerRevach)
 
-# [https://github.com/EvjaG](Evyatar Golan)
+# [Evyatar Golan](https://github.com/EvjaG)
 
-# [https://github.com/gabigut27](Gabi Gutkin)
+# [Gabi Gutkin](https://github.com/gabigut27)
 
-# [https://github.com/NatiHazi](Netanel Hazi)
+# [Netanel Hazi](https://github.com/NatiHazi)
 
-# [https://github.com/Erdatrata](Ratta Erdat)
+# [Ratta Erdat](https://github.com/Erdatrata)
 
+### Diversity
+***
+
+
+### The clients
+***
+
+### Communication
+***
