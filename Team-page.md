@@ -2,7 +2,6 @@
 ***
 # [Eliezer Revach](https://github.com/eliezerRevach)
 * Team Leader
-* Lead Tester
 
 # [Evyatar Golan](https://github.com/EvjaG)
 * Lead Programmer
