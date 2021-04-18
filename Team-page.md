@@ -1,16 +1,12 @@
 ### Developers
+***
+# [https://github.com/eliezerRevach](Eliezer Revach)
 
-# Eliezer Revach
-@eliezerRevach
+# [https://github.com/EvjaG](Evyatar Golan)
 
-# Evyatar Golan
-https://github.com/EvjaG
+# [https://github.com/gabigut27](Gabi Gutkin)
 
-# Gabi Gutkin
-@gabigut27
+# [https://github.com/NatiHazi](Netanel Hazi)
 
-# Netanel Hazi
-@NatiHazi
+# [https://github.com/Erdatrata](Ratta Erdat)
 
-# Ratta Erdat
-@Erdatrata
