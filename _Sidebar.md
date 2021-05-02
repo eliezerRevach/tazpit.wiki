@@ -4,6 +4,12 @@
    * [Requirements](https://github.com/eliezerRevach/tazpit/wiki/Requirements)
    * Design & Architechture
    * [Risk Assessment](https://github.com/eliezerRevach/tazpit/wiki/Risk-Assessment)
+   * Use Cases
+      * General Sketch
+      * Use Case Templates
+         * Registration
+         * Upload a Report
+         * Watch Media
 * Meetings
 * Iterations
 * Help & Support
