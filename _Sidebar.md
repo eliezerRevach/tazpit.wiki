@@ -3,7 +3,7 @@
 * Planning & Design
    * Requirements & Use Cases
    * Design & Architechture
-   * Risk Assessment
+   * [Risk Assessment](https://github.com/eliezerRevach/tazpit/wiki/Risk-Assessment)
 * Meetings
 * Iterations
 * Help & Support
