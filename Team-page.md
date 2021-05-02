@@ -7,6 +7,7 @@
 * Lead Programmer
 
 # [Gabi Gutkin](https://github.com/gabigut27)
+* Lead QA
 
 # [Netanel Hazi](https://github.com/NatiHazi)
 * Lear Designer
