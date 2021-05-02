@@ -1,5 +1,4 @@
-Risk Assessment
-
+## Risk Assessments
 
 |Risk|Type|Explanation|Likelihood|Severity|Outcome|
 |-|-|-|-|-|-|
@@ -12,7 +11,7 @@ Risk Assessment
 
 
 
-
+## Risk Matrix
 
 |<p>`                            `Impact</p><p></p><p>Probability</p>|<p></p><p>Low</p>|<p></p><p>Medium</p>|<p></p><p>High</p>|
 | :- | :- | :- | :- |
